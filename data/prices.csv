@@ -956,3 +956,472 @@ snapshot_date,model_id,name,provider,variant,is_alias,price_status,prompt_usd_pe
 2026-11-23,~x-ai/grok-latest,xAI: Grok Latest,x-ai,base,true,paid,2.0,6.0,500000,2026-07-08,text+image+file->text,,closed
 2026-11-23,~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,z-ai,base,true,paid,0.0399,0.074,1048576,2026-08-27,text+image+video->text,,closed
 2026-11-23,~z-ai/glm-latest,Z.ai: GLM Latest,z-ai,base,true,paid,0.0699,1.4,1048576,2026-08-19,text->text,,closed
+2026-11-30,aion-labs/aion-2.0,AionLabs: Aion-2.0,aion-labs,base,false,paid,0.8,1.6,131072,2026-02-23,text->text,,closed
+2026-11-30,aion-labs/aion-3.0,AionLabs: Aion-3.0,aion-labs,base,false,paid,3.0,6.0,131072,2026-07-07,text->text,,closed
+2026-11-30,aion-labs/aion-3.0-mini,AionLabs: Aion-3.0-Mini,aion-labs,base,false,paid,0.7,1.4,131072,2026-07-07,text->text,,closed
+2026-11-30,aion-labs/aion-3.5,AionLabs: Aion 3.5,aion-labs,base,false,paid,3.0,6.0,262144,2026-09-23,text->text,,closed
+2026-11-30,aion-labs/aion-3.5-mini,AionLabs: Aion 3.5 Mini,aion-labs,base,false,paid,0.7,1.4,262144,2026-09-23,text->text,,closed
+2026-11-30,aion-labs/aion-rp-llama-3.1-8b,AionLabs: Aion-RP 1.0 (8B),aion-labs,base,false,paid,0.8,1.6,32768,2025-02-04,text->text,aion-labs/Aion-RP-Llama-3.1-8B,open-weight
+2026-11-30,amazon/nova-2-lite-v1,Amazon: Nova 2 Lite,amazon,base,false,paid,0.3,2.5,1000000,2025-12-02,text+image+file+video->text,,closed
+2026-11-30,amazon/nova-lite-v1,Amazon: Nova Lite 1.0,amazon,base,false,paid,0.06,0.24,300000,2024-12-05,text+image->text,,closed
+2026-11-30,amazon/nova-micro-v1,Amazon: Nova Micro 1.0,amazon,base,false,paid,0.035,0.14,128000,2024-12-05,text->text,,closed
+2026-11-30,amazon/nova-premier-v1,Amazon: Nova Premier 1.0,amazon,base,false,paid,2.5,12.5,1000000,2025-10-31,text+image->text,,closed
+2026-11-30,amazon/nova-pro-v1,Amazon: Nova Pro 1.0,amazon,base,false,paid,0.8,3.2,300000,2024-12-05,text+image->text,,closed
+2026-11-30,anthracite-org/magnum-v4-72b,Magnum v4 72B,anthracite-org,base,false,paid,2.5,5.0,32768,2024-10-22,text->text,anthracite-org/magnum-v4-72b,open-weight
+2026-11-30,anthropic/claude-fable-5,Anthropic: Claude Fable 5,anthropic,base,false,paid,10.0,50.0,1000000,2026-06-09,text+image+file->text,,closed
+2026-11-30,anthropic/claude-fable-5.1,Anthropic: Claude Fable 5.1,anthropic,base,false,paid,10.0,50.0,1000000,2026-09-01,text+image+file->text,,closed
+2026-11-30,anthropic/claude-fable-5.1:batch,Anthropic: Claude Fable 5.1 (batch),anthropic,batch,false,paid,5.0,25.0,1000000,2026-09-01,text+image+file->text,,closed
+2026-11-30,anthropic/claude-fable-5.2,Anthropic: Claude Fable 5.2,anthropic,base,false,paid,8.0,40.0,1000000,2026-11-09,text+image+file->text,,closed
+2026-11-30,anthropic/claude-fable-5.2:batch,Anthropic: Claude Fable 5.2 (batch),anthropic,batch,false,paid,4.0,20.0,1000000,2026-11-09,text+image+file->text,,closed
+2026-11-30,anthropic/claude-fable-5:batch,Anthropic: Claude Fable 5 (batch),anthropic,batch,false,paid,5.0,25.0,1000000,2026-06-09,text+image+file->text,,closed
+2026-11-30,anthropic/claude-haiku-4.5,Anthropic: Claude Haiku 4.5,anthropic,base,false,paid,1.0,5.0,200000,2025-10-15,text+image+file->text,,closed
+2026-11-30,anthropic/claude-haiku-4.5:batch,Anthropic: Claude Haiku 4.5 (batch),anthropic,batch,false,paid,0.5,2.5,200000,2025-10-15,text+image+file->text,,closed
+2026-11-30,anthropic/claude-haiku-5.5,Anthropic: Claude Haiku 5.5,anthropic,base,false,paid,0.1,0.5,1000000,2026-10-07,text+image+file->text,,closed
+2026-11-30,anthropic/claude-haiku-5.5:batch,Anthropic: Claude Haiku 5.5 (batch),anthropic,batch,false,paid,0.05,0.25,1000000,2026-10-07,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.1,Anthropic: Claude Opus 4.1,anthropic,base,false,paid,15.0,75.0,200000,2025-08-05,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.1:batch,Anthropic: Claude Opus 4.1 (batch),anthropic,batch,false,paid,7.5,37.5,200000,2025-08-05,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.5,Anthropic: Claude Opus 4.5,anthropic,base,false,paid,5.0,25.0,200000,2025-11-24,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.5:batch,Anthropic: Claude Opus 4.5 (batch),anthropic,batch,false,paid,2.5,12.5,200000,2025-11-24,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.6,Anthropic: Claude Opus 4.6,anthropic,base,false,paid,5.0,25.0,1000000,2026-02-04,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.6:batch,Anthropic: Claude Opus 4.6 (batch),anthropic,batch,false,paid,2.5,12.5,1000000,2026-02-04,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.7,Anthropic: Claude Opus 4.7,anthropic,base,false,paid,5.0,25.0,1000000,2026-04-16,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.7:batch,Anthropic: Claude Opus 4.7 (batch),anthropic,batch,false,paid,2.5,12.5,1000000,2026-04-16,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.8,Anthropic: Claude Opus 4.8,anthropic,base,false,paid,5.0,25.0,1000000,2026-05-27,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-4.8:batch,Anthropic: Claude Opus 4.8 (batch),anthropic,batch,false,paid,2.5,12.5,1000000,2026-05-27,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-5,Anthropic: Claude Opus 5,anthropic,base,false,paid,5.0,25.0,1000000,2026-07-24,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-5.5,Anthropic: Claude Opus 5.5,anthropic,base,false,paid,4.0,20.0,1000000,2026-09-22,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-5.5:batch,Anthropic: Claude Opus 5.5 (batch),anthropic,batch,false,paid,2.0,10.0,1000000,2026-09-22,text+image+file->text,,closed
+2026-11-30,anthropic/claude-opus-5:batch,Anthropic: Claude Opus 5 (batch),anthropic,batch,false,paid,2.5,12.5,1000000,2026-07-24,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-4.5,Anthropic: Claude Sonnet 4.5,anthropic,base,false,paid,3.0,15.0,1000000,2025-09-29,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-4.6,Anthropic: Claude Sonnet 4.6,anthropic,base,false,paid,3.0,15.0,1000000,2026-02-17,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-4.6:batch,Anthropic: Claude Sonnet 4.6 (batch),anthropic,batch,false,paid,1.5,7.5,1000000,2026-02-17,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-5,Anthropic: Claude Sonnet 5,anthropic,base,false,paid,2.0,10.0,1000000,2026-06-30,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-5.5,Anthropic: Claude Sonnet 5.5,anthropic,base,false,paid,2.0,10.0,1000000,2026-09-28,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-5.5:batch,Anthropic: Claude Sonnet 5.5 (batch),anthropic,batch,false,paid,1.0,5.0,1000000,2026-09-28,text+image+file->text,,closed
+2026-11-30,anthropic/claude-sonnet-5:batch,Anthropic: Claude Sonnet 5 (batch),anthropic,batch,false,paid,1.0,5.0,1000000,2026-06-30,text+image+file->text,,closed
+2026-11-30,baidu/ernie-5.5-flash-preview:free,Baidu: ERNIE-5.5-Flash-Preview (free),baidu,free,false,free,0.0,0.0,1024000,2026-11-10,text->text,baidu/ERNIE-5.5-Flash-Preview,open-weight
+2026-11-30,baidu/ernie-light-dt-1.0-intl,Baidu: ERNIE-Light-DT-1.0,baidu,base,false,paid,1.13,3.94,1024000,2026-11-10,text->text,,closed
+2026-11-30,bytedance-seed/seed-2-1-turbo,ByteDance Seed: Seed 2.1 Turbo,bytedance-seed,base,false,paid,0.5,2.5,262144,2026-08-12,text+image+video->text,,closed
+2026-11-30,bytedance-seed/seed-2.0-lite,ByteDance Seed: Seed-2.0-Lite,bytedance-seed,base,false,paid,0.25,2.0,262144,2026-03-10,text+image+video->text,,closed
+2026-11-30,bytedance-seed/seed-2.0-mini,ByteDance Seed: Seed-2.0-Mini,bytedance-seed,base,false,paid,0.1,0.4,262144,2026-02-26,text+image+video->text,,closed
+2026-11-30,bytedance/ui-tars-1.5-7b,ByteDance: UI-TARS 7B ,bytedance,base,false,paid,0.1,0.2,128000,2025-07-22,text+image->text,ByteDance-Seed/UI-TARS-1.5-7B,open-weight
+2026-11-30,cognitivecomputations/dolphin-mistral-24b-venice-edition,Venice: Uncensored,cognitivecomputations,base,false,paid,0.2,0.9,128000,2025-07-09,text->text,cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition,open-weight
+2026-11-30,cohere/command-a,Cohere: Command A,cohere,base,false,paid,2.5,10.0,256000,2025-03-13,text->text,CohereForAI/c4ai-command-a-03-2025,open-weight
+2026-11-30,cohere/command-a-plus,Cohere: Command A+,cohere,base,false,paid,0.3,1.5,192000,2026-09-22,text+image->text,CohereLabs/command-a-plus-05-2026-bf16,open-weight
+2026-11-30,cohere/command-r-08-2024,Cohere: Command R (08-2024),cohere,base,false,paid,0.15,0.6,128000,2024-08-30,text->text,CohereLabs/c4ai-command-r-08-2024,open-weight
+2026-11-30,cohere/command-r-plus-08-2024,Cohere: Command R+ (08-2024),cohere,base,false,paid,2.5,10.0,128000,2024-08-30,text->text,CohereLabs/c4ai-command-r-plus-08-2024,open-weight
+2026-11-30,cohere/command-r7b-12-2024,Cohere: Command R7B (12-2024),cohere,base,false,paid,0.0375,0.15,128000,2024-12-14,text->text,CohereLabs/c4ai-command-r7b-12-2024,open-weight
+2026-11-30,deepseek/deepseek-chat,DeepSeek: DeepSeek V3,deepseek,base,false,paid,0.2574,1.0287,163840,2024-12-26,text->text,deepseek-ai/DeepSeek-V3,open-weight
+2026-11-30,deepseek/deepseek-chat-v3-0324,DeepSeek: DeepSeek V3 0324,deepseek,base,false,paid,0.25,1.0,163840,2025-03-24,text->text,deepseek-ai/DeepSeek-V3-0324,open-weight
+2026-11-30,deepseek/deepseek-chat-v3.1,DeepSeek: DeepSeek V3.1,deepseek,base,false,paid,0.25,0.95,163840,2025-08-21,text->text,deepseek-ai/DeepSeek-V3.1,open-weight
+2026-11-30,deepseek/deepseek-r1-0528,DeepSeek: R1 0528,deepseek,base,false,paid,0.5,2.18,163840,2025-05-28,text->text,deepseek-ai/DeepSeek-R1-0528,open-weight
+2026-11-30,deepseek/deepseek-v3.1-terminus,DeepSeek: DeepSeek V3.1 Terminus,deepseek,base,false,paid,0.27,1.0,163840,2025-09-22,text->text,deepseek-ai/DeepSeek-V3.1-Terminus,open-weight
+2026-11-30,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,deepseek,base,false,paid,0.26,0.38,163840,2025-12-01,text->text,deepseek-ai/DeepSeek-V3.2,open-weight
+2026-11-30,deepseek/deepseek-v3.2-exp,DeepSeek: DeepSeek V3.2 Exp,deepseek,base,false,paid,0.27,0.41,163840,2025-09-29,text->text,deepseek-ai/DeepSeek-V3.2-Exp,open-weight
+2026-11-30,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,deepseek,base,false,paid,0.09,0.18,1048576,2026-04-24,text->text,deepseek-ai/DeepSeek-V4-Flash,open-weight
+2026-11-30,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,deepseek,base,false,paid,0.0456,0.27,1048576,2026-07-31,text->text,deepseek-ai/DeepSeek-V4-Flash-0731,open-weight
+2026-11-30,deepseek/deepseek-v4-flash-0731:batch,DeepSeek: DeepSeek V4 Flash 0731 (batch),deepseek,batch,false,paid,0.048,0.144,1048576,2026-07-31,text->text,deepseek-ai/DeepSeek-V4-Flash-0731,open-weight
+2026-11-30,deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,deepseek,base,false,paid,0.2156,0.6468,1048576,2026-08-21,text+image->text,deepseek-ai/DeepSeek-V4-Flash-Vision-Exp,open-weight
+2026-11-30,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,base,false,paid,0.747074,1.5063,1048576,2026-04-24,text->text,deepseek-ai/DeepSeek-V4-Pro,open-weight
+2026-11-30,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,deepseek,base,false,paid,0.0999,5.0,1048576,2026-08-12,text->text,deepseek-ai/DeepSeek-V4-Pro-0813,open-weight
+2026-11-30,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,deepseek,base,false,paid,0.051,0.567,1048576,2026-09-10,text+image->text,deepseek-ai/DeepSeek-V4.1-Flash,open-weight
+2026-11-30,deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,base,false,paid,0.15,0.6,1048576,2026-10-17,text+image->text,deepseek-ai/DeepSeek-V4.1-Flash-1017,open-weight
+2026-11-30,deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),deepseek,batch,false,paid,0.035,0.149,1048576,2026-10-17,text+image->text,deepseek-ai/DeepSeek-V4.1-Flash-1017,open-weight
+2026-11-30,deepseek/deepseek-v4.1-flash:batch,DeepSeek: DeepSeek V4.1 Flash (batch),deepseek,batch,false,paid,0.05,0.15,1048576,2026-09-10,text+image->text,deepseek-ai/DeepSeek-V4.1-Flash,open-weight
+2026-11-30,elorian/glimpse,Elorian: Glimpse,elorian,base,false,paid,0.6,3.0,262144,2026-10-17,text+image+video->text,,closed
+2026-11-30,fireworks/ember-1,Fireworks: Ember-1,fireworks,base,false,paid,3.0,15.0,1048576,2026-09-24,text+image->text,,closed
+2026-11-30,google/gemini-2.5-flash,Google: Gemini 2.5 Flash,google,base,false,paid,0.3,2.5,1048576,2025-06-17,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-2.5-flash-image,Google: Nano Banana (Gemini 2.5 Flash Image),google,base,false,paid,0.3,2.5,32768,2025-10-07,text+image->text+image,,closed
+2026-11-30,google/gemini-2.5-flash-lite,Google: Gemini 2.5 Flash Lite,google,base,false,paid,0.1,0.4,1048576,2025-07-22,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-2.5-pro,Google: Gemini 2.5 Pro,google,base,false,paid,1.25,10.0,1048576,2025-06-17,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-2.5-pro-preview,Google: Gemini 2.5 Pro Preview 06-05,google,base,false,paid,1.25,10.0,1048576,2025-06-05,text+image+file+audio->text,,closed
+2026-11-30,google/gemini-3-flash-preview,Google: Gemini 3 Flash Preview,google,base,false,paid,0.5,3.0,1048576,2025-12-17,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3-flash-preview:batch,Google: Gemini 3 Flash Preview (batch),google,batch,false,paid,0.25,1.5,1048576,2025-12-17,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3-pro-image,Google: Nano Banana Pro (Gemini 3 Pro Image),google,base,false,paid,2.0,12.0,131072,2026-06-18,text+image->text+image,,closed
+2026-11-30,google/gemini-3-pro-image-preview,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),google,base,false,paid,2.0,12.0,65536,2025-11-20,text+image->text+image,,closed
+2026-11-30,google/gemini-3.1-flash-image,Google: Nano Banana 2 (Gemini 3.1 Flash Image),google,base,false,paid,0.5,3.0,131072,2026-06-18,text+image->text+image,,closed
+2026-11-30,google/gemini-3.1-flash-image-preview,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),google,base,false,paid,0.5,3.0,65536,2026-02-26,text+image->text+image,,closed
+2026-11-30,google/gemini-3.1-flash-lite,Google: Gemini 3.1 Flash Lite,google,base,false,paid,0.25,1.5,1048576,2026-05-07,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.1-flash-lite-image,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),google,base,false,paid,0.25,1.5,65536,2026-06-30,text+image->text+image,,closed
+2026-11-30,google/gemini-3.1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,google,base,false,paid,0.25,1.5,1048576,2026-03-03,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.1-flash-lite:batch,Google: Gemini 3.1 Flash Lite (batch),google,batch,false,paid,0.125,0.75,1048576,2026-05-07,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.1-pro-preview,Google: Gemini 3.1 Pro Preview,google,base,false,paid,2.0,12.0,1048576,2026-02-19,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.1-pro-preview-customtools,Google: Gemini 3.1 Pro Preview Custom Tools,google,base,false,paid,2.0,12.0,1048576,2026-02-25,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.1-pro-preview:batch,Google: Gemini 3.1 Pro Preview (batch),google,batch,false,paid,1.0,6.0,1048576,2026-02-19,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.5-flash,Google: Gemini 3.5 Flash,google,base,false,paid,1.5,9.0,1048576,2026-05-19,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.5-flash-lite,Google: Gemini 3.5 Flash Lite,google,base,false,paid,0.3,2.5,1048576,2026-07-21,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.5-flash-lite:batch,Google: Gemini 3.5 Flash Lite (batch),google,batch,false,paid,0.15,1.25,1048576,2026-07-21,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.5-flash:batch,Google: Gemini 3.5 Flash (batch),google,batch,false,paid,0.75,4.5,1048576,2026-05-19,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.6-flash,Google: Gemini 3.6 Flash,google,base,false,paid,0.75,3.75,1048576,2026-07-21,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.6-flash:batch,Google: Gemini 3.6 Flash (batch),google,batch,false,paid,0.375,1.875,1048576,2026-07-21,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.7-flash,Google: Gemini 3.7 Flash,google,base,false,paid,0.75,3.75,1048576,2026-08-13,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.7-flash:batch,Google: Gemini 3.7 Flash (batch),google,batch,false,paid,0.375,1.875,1048576,2026-08-13,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.8-flash,Google: Gemini 3.8 Flash,google,base,false,paid,0.825,4.125,1048576,2026-09-02,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-3.8-flash:batch,Google: Gemini 3.8 Flash (batch),google,batch,false,paid,0.375,1.875,1048576,2026-09-02,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-argon,Google: Gemini 4 Argon,google,base,false,paid,2.0,10.0,1048576,2026-10-13,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-argon:batch,Google: Gemini 4 Argon (batch),google,batch,false,paid,1.0,5.0,1048576,2026-10-13,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-carbon,Google: Gemini 4 Carbon,google,base,false,paid,2.0,10.0,1048576,2026-11-10,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-carbon:batch,Google: Gemini 4 Carbon (batch),google,batch,false,paid,1.0,5.0,1048576,2026-11-10,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-hydrogen,Google: Gemini 4 Hydrogen,google,base,false,paid,1.5,7.5,1048576,2026-11-12,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-hydrogen:batch,Google: Gemini 4 Hydrogen (batch),google,batch,false,paid,0.75,3.75,1048576,2026-11-12,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-neon,Google: Gemini 4 Neon,google,base,false,paid,3.0,15.0,1048576,2026-11-18,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-4-neon:batch,Google: Gemini 4 Neon (batch),google,batch,false,paid,1.5,7.5,1048576,2026-11-18,text+image+file+audio+video->text,,closed
+2026-11-30,google/gemini-nano-banana-2.1,Google: Nano Banana 2.1,google,base,false,paid,1.5,7.5,65536,2026-10-06,text+image->text+image,,closed
+2026-11-30,google/gemini-omni-1.1-flash,Google: Gemini Omni 1.1 Flash,google,base,false,paid,1.5,9.0,131072,2026-11-04,text+image+video->text+video,,closed
+2026-11-30,google/gemini-omni-1.2-flash,Google: Gemini Omni 1.2 Flash,google,base,false,paid,1.5,9.0,131072,2026-11-05,text+image+video->text+video,,closed
+2026-11-30,google/gemma-2-27b-it,Google: Gemma 2 27B,google,base,false,paid,0.65,0.65,8192,2024-07-13,text->text,google/gemma-2-27b-it,open-weight
+2026-11-30,google/gemma-3-12b-it,Google: Gemma 3 12B,google,base,false,paid,0.05,0.15,131072,2025-03-13,text+image->text,google/gemma-3-12b-it,open-weight
+2026-11-30,google/gemma-3-27b-it,Google: Gemma 3 27B,google,base,false,paid,0.08,0.16,131072,2025-03-12,text+image->text,google/gemma-3-27b-it,open-weight
+2026-11-30,google/gemma-3-4b-it,Google: Gemma 3 4B,google,base,false,paid,0.04,0.05,131072,2025-03-13,text+image->text,google/gemma-3-4b-it,open-weight
+2026-11-30,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,google,base,false,paid,0.09,0.3,262144,2026-04-03,text+image+video->text,google/gemma-4-26B-A4B-it,open-weight
+2026-11-30,google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B  (free),google,free,false,free,0.0,0.0,262144,2026-04-03,text+image+video->text,google/gemma-4-26B-A4B-it,open-weight
+2026-11-30,google/gemma-4-31b-it,Google: Gemma 4 31B,google,base,false,paid,0.2,0.4,262144,2026-04-02,text+image+video->text,google/gemma-4-31B-it,open-weight
+2026-11-30,google/gemma-4-31b-it:free,Google: Gemma 4 31B (free),google,free,false,free,0.0,0.0,262144,2026-04-02,text+image+video->text,google/gemma-4-31B-it,open-weight
+2026-11-30,google/lyria-3-clip-preview,Google: Lyria 3 Clip Preview,google,base,false,free,0.0,0.0,1048576,2026-03-30,text+image->text+audio,,closed
+2026-11-30,google/lyria-3-pro-preview,Google: Lyria 3 Pro Preview,google,base,false,free,0.0,0.0,1048576,2026-03-30,text+image->text+audio,,closed
+2026-11-30,gryphe/mythomax-l2-13b,MythoMax 13B,gryphe,base,false,paid,0.3,0.5,8192,2023-07-02,text->text,Gryphe/MythoMax-L2-13b,open-weight
+2026-11-30,ibm-granite/granite-4.2-8b,IBM: Granite 4.2 8B,ibm-granite,base,false,paid,0.06,0.15,131072,2026-08-31,text->text,ibm-granite/granite-4.2-8b,open-weight
+2026-11-30,inclusionai/ling-3.0-flash,inclusionAI: Ling 3.0 Flash,inclusionai,base,false,paid,0.021,0.063,262144,2026-07-23,text->text,inclusionAI/Ling-3.0-flash,open-weight
+2026-11-30,inclusionai/ling-3.0-flash-vl,inclusionAI: Ling 3.0 Flash VL,inclusionai,base,false,paid,0.06,0.18,131072,2026-09-10,text+image+video->text,inclusionAI/Ling-3.0-flash-VL,open-weight
+2026-11-30,inclusionai/ling-3.1-flash,inclusionAI: Ling 3.1 Flash,inclusionai,base,false,paid,0.075,0.225,1048576,2026-10-02,text->text,inclusionAI/Ling-3.1-flash,open-weight
+2026-11-30,inclusionai/ling-3.2-air,inclusionAI: Ling 3.2 Air,inclusionai,base,false,paid,0.5,1.0,262144,2026-11-25,text+image->text,inclusionAI/Ling-3.2-air,open-weight
+2026-11-30,inclusionai/ling-3.2-flash,inclusionAI: Ling 3.2 Flash,inclusionai,base,false,paid,0.3,0.9,1048576,2026-11-13,text+image->text,inclusionAI/Ling-3.2-flash,open-weight
+2026-11-30,inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,inclusionai,base,false,paid,0.06,0.18,131072,2026-11-26,text+image->text,inclusionAI/LingSante-3.1-air-VL,open-weight
+2026-11-30,inference-net/schematron-v2-small,Inference.net: Schematron V2 Small,inference-net,base,false,paid,0.05,0.23,128000,2026-09-12,text->text,inference-net/schematron-v2-llama-3.2-3b,open-weight
+2026-11-30,inference-net/schematron-v2-turbo,Inference.net: Schematron V2 Turbo,inference-net,base,false,paid,0.03,0.15,128000,2026-09-12,text->text,inference-net/schematron-v2-granite-4.0-h-micro,open-weight
+2026-11-30,kt/midm-k-3.0-pro,KT: Mi:dm K 3.0 Pro,kt,base,false,paid,0.2,0.8,261795,2026-11-05,text->text,,closed
+2026-11-30,liquid/lfm-2.5-24b-a2b,LiquidAI: LFM2.5-24B-A2B,liquid,base,false,paid,0.05,0.7,128000,2026-10-13,text->text,LiquidAI/LFM2.5-24B-A2B,open-weight
+2026-11-30,liquid/lfm-3-1.7b,LiquidAI: LFM3-1.7B,liquid,base,false,paid,0.08,0.2,262144,2026-11-06,text->text,LiquidAI/LFM3-1.7B,open-weight
+2026-11-30,liquid/lfm-3-1.7b:free,LiquidAI: LFM3-1.7B (free),liquid,free,false,free,0.0,0.0,262144,2026-11-06,text->text,LiquidAI/LFM3-1.7B,open-weight
+2026-11-30,mancer/weaver,Mancer: Weaver (alpha),mancer,base,false,paid,0.3,0.5,8000,2023-08-02,text->text,,closed
+2026-11-30,meta-llama/llama-3.1-70b-instruct,Meta: Llama 3.1 70B Instruct,meta-llama,base,false,paid,0.72,0.72,131072,2024-07-23,text->text,meta-llama/Meta-Llama-3.1-70B-Instruct,open-weight
+2026-11-30,meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,base,false,paid,0.05,0.08,131072,2024-07-23,text->text,meta-llama/Meta-Llama-3.1-8B-Instruct,open-weight
+2026-11-30,meta-llama/llama-3.2-3b-instruct,Meta: Llama 3.2 3B Instruct,meta-llama,base,false,paid,0.05,0.33,131072,2024-09-25,text->text,meta-llama/Llama-3.2-3B-Instruct,open-weight
+2026-11-30,meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,meta-llama,base,false,paid,0.59,0.79,131072,2024-12-06,text->text,meta-llama/Llama-3.3-70B-Instruct,open-weight
+2026-11-30,meta-llama/llama-4-maverick,Meta: Llama 4 Maverick,meta-llama,base,false,paid,0.35,1.0,524288,2025-04-05,text+image->text,meta-llama/Llama-4-Maverick-17B-128E-Instruct,open-weight
+2026-11-30,meta-llama/llama-4-scout,Meta: Llama 4 Scout,meta-llama,base,false,paid,0.1,0.3,1310720,2025-04-05,text+image->text,meta-llama/Llama-4-Scout-17B-16E-Instruct,open-weight
+2026-11-30,meta-llama/llama-guard-4-12b,Meta: Llama Guard 4 12B,meta-llama,base,false,paid,0.18,0.18,163840,2025-04-30,text+image->text,meta-llama/Llama-Guard-4-12B,open-weight
+2026-11-30,meta/muse-ember,Meta: Muse Ember,meta,base,false,paid,0.1,0.5,1048576,2026-11-09,text+image+file+audio+video->text,,closed
+2026-11-30,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,meta,base,false,paid,0.3,1.2,131072,2026-08-09,text+image->text,meta-models/Muse-Glimmer-30B,open-weight
+2026-11-30,meta/muse-glimmer-30b:batch,Meta: Muse Glimmer 30B (batch),meta,batch,false,paid,0.24,0.96,131072,2026-08-09,text+image->text,meta-models/Muse-Glimmer-30B,open-weight
+2026-11-30,meta/muse-spark-1.1,Meta: Muse Spark 1.1,meta,base,false,paid,1.25,4.25,1048576,2026-07-16,text+image+file+video->text,,closed
+2026-11-30,meta/muse-spark-1.2,Meta: Muse Spark 1.2,meta,base,false,paid,1.25,4.25,1048576,2026-08-05,text+image+file+video->text,,closed
+2026-11-30,meta/muse-spark-1.2-contributor,Meta: Muse Spark 1.2 Contributor,meta,base,false,paid,0.1,0.2,1048576,2026-08-21,text+image+file+video->text,,closed
+2026-11-30,meta/muse-spark-1.3,Meta: Muse Spark 1.3,meta,base,false,paid,1.25,4.25,1048576,2026-09-02,text+image+file+video->text,,closed
+2026-11-30,meta/muse-spark-1.3-contributor,Meta: Muse Spark 1.3 Contributor,meta,base,false,paid,0.1,0.2,1048576,2026-09-02,text+image+file+video->text,,closed
+2026-11-30,meta/muse-spark-open,Meta: Muse Spark Open,meta,base,false,paid,1.25,4.25,1048576,2026-10-15,text+image+file+audio+video->text,meta-models/Muse-Spark-Open-816B-A42B,open-weight
+2026-11-30,meta/muse-wonder,Meta: Muse Wonder,meta,base,false,paid,4.0,20.0,1048576,2026-10-12,text+image+file+audio+video->text,,closed
+2026-11-30,microsoft/phi-4,Microsoft: Phi 4,microsoft,base,false,paid,0.07,0.14,16384,2025-01-10,text->text,microsoft/phi-4,open-weight
+2026-11-30,minimax/minimax-m2.5,MiniMax: MiniMax M2.5,minimax,base,false,paid,0.3,1.2,65536,2026-02-12,text->text,MiniMaxAI/MiniMax-M2.5,open-weight
+2026-11-30,minimax/minimax-m2.7,MiniMax: MiniMax M2.7,minimax,base,false,paid,0.6,1.8,196608,2026-03-18,text->text,MiniMaxAI/MiniMax-M2.7,open-weight
+2026-11-30,minimax/minimax-m3,MiniMax: MiniMax M3,minimax,base,false,paid,0.3,1.2,1048576,2026-05-31,text+image+video->text,MiniMaxAI/Minimax-M3,open-weight
+2026-11-30,minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,base,false,paid,0.075,0.3,1048576,2026-10-19,text+image+video->text,MiniMaxAI/MiniMax-M3.1-Flash,open-weight
+2026-11-30,minimax/minimax-m3:batch,MiniMax: MiniMax M3 (batch),minimax,batch,false,paid,0.224,0.88,524288,2026-05-31,text+image+video->text,MiniMaxAI/Minimax-M3,open-weight
+2026-11-30,mistralai/codestral-2508,Mistral: Codestral 2508,mistralai,base,false,paid,0.3,0.9,256000,2025-08-01,text+file->text,,closed
+2026-11-30,mistralai/codestral-2508:batch,Mistral: Codestral 2508 (batch),mistralai,batch,false,paid,0.15,0.45,256000,2025-08-01,text+file->text,,closed
+2026-11-30,mistralai/devstral-2512,Mistral: Devstral 2 2512,mistralai,base,false,paid,0.4,2.0,262144,2025-12-09,text+file->text,mistralai/Devstral-2-123B-Instruct-2512,open-weight
+2026-11-30,mistralai/ministral-14b-2512,Mistral: Ministral 3 14B 2512,mistralai,base,false,paid,0.2,0.2,262144,2025-12-02,text+image->text,mistralai/Ministral-3-14B-Instruct-2512,open-weight
+2026-11-30,mistralai/ministral-3b-2512,Mistral: Ministral 3 3B 2512,mistralai,base,false,paid,0.1,0.1,131072,2025-12-02,text+image->text,mistralai/Ministral-3-3B-Instruct-2512,open-weight
+2026-11-30,mistralai/ministral-8b-2512,Mistral: Ministral 3 8B 2512,mistralai,base,false,paid,0.15,0.15,262144,2025-12-02,text+image->text,mistralai/Ministral-3-8B-Instruct-2512,open-weight
+2026-11-30,mistralai/ministral-8b-2512:batch,Mistral: Ministral 3 8B 2512 (batch),mistralai,batch,false,paid,0.075,0.075,262144,2025-12-02,text+image->text,mistralai/Ministral-3-8B-Instruct-2512,open-weight
+2026-11-30,mistralai/mistral-large,Mistral Large,mistralai,base,false,paid,2.0,6.0,128000,2024-02-26,text+file->text,,closed
+2026-11-30,mistralai/mistral-large-2407,Mistral Large 2407,mistralai,base,false,paid,2.0,6.0,131072,2024-11-19,text+file->text,mistralai/Mistral-Large-Instruct-2407,open-weight
+2026-11-30,mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai,base,false,paid,0.5,1.5,262144,2025-12-01,text+image+file->text,mistralai/Mistral-Large-3-675B-Instruct-2512,open-weight
+2026-11-30,mistralai/mistral-large-2512:batch,Mistral: Mistral Large 3 2512 (batch),mistralai,batch,false,paid,0.25,0.75,262144,2025-12-01,text+image+file->text,mistralai/Mistral-Large-3-675B-Instruct-2512,open-weight
+2026-11-30,mistralai/mistral-large-4-0,Mistral: Mistral Large 4,mistralai,base,false,paid,0.7,2.1,1048576,2026-10-06,text+image->text,mistralai/Mistral-Large-4-1T-A52B,open-weight
+2026-11-30,mistralai/mistral-medium-3-5,Mistral: Mistral Medium 3.5,mistralai,base,false,paid,1.5,7.5,262144,2026-04-30,text+image+file->text,mistralai/Mistral-Medium-3.5-128B,open-weight
+2026-11-30,mistralai/mistral-medium-3-5:batch,Mistral: Mistral Medium 3.5 (batch),mistralai,batch,false,paid,0.75,3.75,262144,2026-04-30,text+image+file->text,mistralai/Mistral-Medium-3.5-128B,open-weight
+2026-11-30,mistralai/mistral-nemo,Mistral: Mistral Nemo,mistralai,base,false,paid,0.029,0.03,131072,2024-07-19,text->text,mistralai/Mistral-Nemo-Instruct-2407,open-weight
+2026-11-30,mistralai/mistral-saba,Mistral: Saba,mistralai,base,false,paid,0.2,0.6,32768,2025-02-17,text+file->text,,closed
+2026-11-30,mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai,base,false,paid,0.05,0.08,32768,2025-01-30,text->text,mistralai/Mistral-Small-24B-Instruct-2501,open-weight
+2026-11-30,mistralai/mistral-small-2603,Mistral: Mistral Small 4,mistralai,base,false,paid,0.15,0.6,262144,2026-03-16,text+image->text,mistralai/Mistral-Small-4-119B-2603,open-weight
+2026-11-30,mistralai/mistral-small-2603:batch,Mistral: Mistral Small 4 (batch),mistralai,batch,false,paid,0.075,0.3,262144,2026-03-16,text+image->text,mistralai/Mistral-Small-4-119B-2603,open-weight
+2026-11-30,mistralai/mistral-small-3.1-24b-instruct,Mistral: Mistral Small 3.1 24B,mistralai,base,false,paid,0.351,0.555,128000,2025-03-17,text+image->text,mistralai/Mistral-Small-3.1-24B-Instruct-2503,open-weight
+2026-11-30,mistralai/mistral-small-3.2-24b-instruct,Mistral: Mistral Small 3.2 24B,mistralai,base,false,paid,0.075,0.2,256000,2025-06-20,text+image->text,mistralai/Mistral-Small-3.2-24B-Instruct-2506,open-weight
+2026-11-30,mistralai/mixtral-8x22b-instruct,Mistral: Mixtral 8x22B Instruct,mistralai,base,false,paid,2.0,6.0,65536,2024-04-17,text+file->text,mistralai/Mixtral-8x22B-Instruct-v0.1,open-weight
+2026-11-30,mistralai/pixtral-large-2502,Mistral: Pixtral Large 2502,mistralai,base,false,paid,2.0,6.0,128000,2026-11-20,text+image->text,,closed
+2026-11-30,mistralai/voxtral-small-24b-2507,Mistral: Voxtral Small 24B 2507,mistralai,base,false,paid,0.1,0.3,32768,2025-10-30,text+file+audio->text,mistralai/Voxtral-Small-24B-2507,open-weight
+2026-11-30,moonshotai/kimi-k2-0905,MoonshotAI: Kimi K2 0905,moonshotai,base,false,paid,0.6,2.5,262144,2025-09-04,text->text,moonshotai/Kimi-K2-Instruct-0905,open-weight
+2026-11-30,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,moonshotai,base,false,paid,0.6,3.0,262144,2026-01-27,text+image->text,moonshotai/Kimi-K2.5,open-weight
+2026-11-30,moonshotai/kimi-k2.6,MoonshotAI: Kimi K2.6,moonshotai,base,false,paid,0.65,3.41,262144,2026-04-20,text+image->text,moonshotai/Kimi-K2.6,open-weight
+2026-11-30,moonshotai/kimi-k2.7-code,MoonshotAI: Kimi K2.7 Code,moonshotai,base,false,paid,0.63,3.5,262144,2026-06-12,text+image->text,moonshotai/Kimi-K2.7-Code,open-weight
+2026-11-30,moonshotai/kimi-k3,MoonshotAI: Kimi K3,moonshotai,base,false,paid,0.192,16.0,1048576,2026-07-16,text+image+video->text,moonshotai/Kimi-K3,open-weight
+2026-11-30,moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,moonshotai,base,false,paid,0.253,8.8,1048576,2026-10-23,text+image+video->text,moonshotai/Kimi-K3.1-Pro,open-weight
+2026-11-30,moonshotai/kimi-k3.1-pro:batch,MoonshotAI: Kimi K3.1 Pro (batch),moonshotai,batch,false,paid,0.372,5.583,1048576,2026-10-23,text+image+video->text,moonshotai/Kimi-K3.1-Pro,open-weight
+2026-11-30,moonshotai/kimi-k3:batch,MoonshotAI: Kimi K3 (batch),moonshotai,batch,false,paid,2.28,11.4,1048576,2026-07-16,text+image+video->text,moonshotai/Kimi-K3,open-weight
+2026-11-30,morph/morph-v3-fast,Morph: Morph V3 Fast,morph,base,false,paid,0.8,1.2,262144,2025-07-07,text->text,,closed
+2026-11-30,morph/morph-v3-fast:batch,Morph: Morph V3 Fast (batch),morph,batch,false,paid,0.4,0.6,81920,2025-07-07,text->text,,closed
+2026-11-30,morph/morph-v3-large,Morph: Morph V3 Large,morph,base,false,paid,0.9,1.9,262144,2025-07-07,text->text,,closed
+2026-11-30,morph/morph-v3-large:batch,Morph: Morph V3 Large (batch),morph,batch,false,paid,0.45,0.95,262144,2025-07-07,text->text,,closed
+2026-11-30,motif-technologies/motif-3,Motif Technologies: Motif 3,motif-technologies,base,false,paid,0.3,1.2,262144,2026-11-02,text->text,Motif-Technologies/Motif-3,open-weight
+2026-11-30,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,nousresearch,base,false,paid,1.0,3.0,131072,2025-08-26,text->text,NousResearch/Hermes-4-405B,open-weight
+2026-11-30,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,nvidia,base,false,paid,0.06,0.24,262144,2025-12-14,text->text,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,open-weight
+2026-11-30,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,NVIDIA: Nemotron 3 Nano Omni (free),nvidia,free,false,free,0.0,0.0,256000,2026-04-28,text+image+audio+video->text,nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16,open-weight
+2026-11-30,nvidia/nemotron-3-super-120b-a12b,NVIDIA: Nemotron 3 Super,nvidia,base,false,paid,0.075,0.4,262144,2026-03-11,text->text,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8,open-weight
+2026-11-30,nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,nvidia,base,false,paid,0.5,2.15,262144,2026-06-04,text->text,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,open-weight
+2026-11-30,nvidia/nemotron-3-ultra-550b-a55b:free,NVIDIA: Nemotron 3 Ultra (free),nvidia,free,false,free,0.0,0.0,1000000,2026-06-04,text->text,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,open-weight
+2026-11-30,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,base,false,paid,0.07,0.2,1048576,2026-08-11,text->text,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,open-weight
+2026-11-30,nvidia/nemotron-3.5-lightning:free,NVIDIA: Nemotron 3.5 Lightning (free),nvidia,free,false,free,0.0,0.0,1000000,2026-08-11,text->text,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,open-weight
+2026-11-30,nvidia/nemotron-3.5-super-vl,NVIDIA: Nemotron 3.5 Super VL,nvidia,base,false,paid,0.15,0.45,1048576,2026-10-15,text+image+video->text,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,open-weight
+2026-11-30,nvidia/nemotron-3.5-super-vl:free,NVIDIA: Nemotron 3.5 Super VL (free),nvidia,free,false,free,0.0,0.0,1000000,2026-10-15,text+image+video->text,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,open-weight
+2026-11-30,nvidia/switchyard,NVIDIA: Switchyard,nvidia,base,false,variable,,,1000000,2026-09-21,text->text,,closed
+2026-11-30,openai/gpt-3.5-turbo-0613,OpenAI: GPT-3.5 Turbo (older v0613),openai,base,false,paid,1.0,2.0,4095,2024-01-25,text->text,,closed
+2026-11-30,openai/gpt-3.5-turbo-16k,OpenAI: GPT-3.5 Turbo 16k,openai,base,false,paid,3.0,4.0,16385,2023-08-28,text->text,,closed
+2026-11-30,openai/gpt-4,OpenAI: GPT-4,openai,base,false,paid,30.0,60.0,8191,2023-05-28,text->text,,closed
+2026-11-30,openai/gpt-4-turbo:batch,OpenAI: GPT-4 Turbo (batch),openai,batch,false,paid,5.0,15.0,128000,2024-04-09,text+image->text,,closed
+2026-11-30,openai/gpt-4.1,OpenAI: GPT-4.1,openai,base,false,paid,2.0,8.0,1047576,2025-04-14,text+image+file->text,,closed
+2026-11-30,openai/gpt-4.1-mini,OpenAI: GPT-4.1 Mini,openai,base,false,paid,0.4,1.6,1047576,2025-04-14,text+image+file->text,,closed
+2026-11-30,openai/gpt-4.1-mini:batch,OpenAI: GPT-4.1 Mini (batch),openai,batch,false,paid,0.2,0.8,1047576,2025-04-14,text+image+file->text,,closed
+2026-11-30,openai/gpt-4.1-nano,OpenAI: GPT-4.1 Nano,openai,base,false,paid,0.1,0.4,1047576,2025-04-14,text+image+file->text,,closed
+2026-11-30,openai/gpt-4.1-nano:batch,OpenAI: GPT-4.1 Nano (batch),openai,batch,false,paid,0.05,0.2,1047576,2025-04-14,text+image+file->text,,closed
+2026-11-30,openai/gpt-4.1:batch,OpenAI: GPT-4.1 (batch),openai,batch,false,paid,1.0,4.0,1047576,2025-04-14,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o,OpenAI: GPT-4o,openai,base,false,paid,2.5,10.0,128000,2024-05-13,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o-2024-05-13,OpenAI: GPT-4o (2024-05-13),openai,base,false,paid,5.0,15.0,128000,2024-05-13,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o-2024-08-06,OpenAI: GPT-4o (2024-08-06),openai,base,false,paid,2.5,10.0,128000,2024-08-06,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o-2024-11-20,OpenAI: GPT-4o (2024-11-20),openai,base,false,paid,2.5,10.0,128000,2024-11-20,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o-mini,OpenAI: GPT-4o-mini,openai,base,false,paid,0.15,0.6,128000,2024-07-18,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o-mini-2024-07-18,OpenAI: GPT-4o-mini (2024-07-18),openai,base,false,paid,0.15,0.6,128000,2024-07-18,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o-mini:batch,OpenAI: GPT-4o-mini (batch),openai,batch,false,paid,0.075,0.3,128000,2024-07-18,text+image+file->text,,closed
+2026-11-30,openai/gpt-4o:batch,OpenAI: GPT-4o (batch),openai,batch,false,paid,1.25,5.0,128000,2024-05-13,text+image+file->text,,closed
+2026-11-30,openai/gpt-5,OpenAI: GPT-5,openai,base,false,paid,1.25,10.0,400000,2025-08-07,text+image+file->text,,closed
+2026-11-30,openai/gpt-5-image,OpenAI: GPT-5 Image,openai,base,false,paid,10.0,10.0,400000,2025-10-14,text+image+file->text+image,,closed
+2026-11-30,openai/gpt-5-image-mini,OpenAI: GPT-5 Image Mini,openai,base,false,paid,2.5,2.0,400000,2025-10-16,text+image+file->text+image,,closed
+2026-11-30,openai/gpt-5-mini,OpenAI: GPT-5 Mini,openai,base,false,paid,0.25,2.0,400000,2025-08-07,text+image+file->text,,closed
+2026-11-30,openai/gpt-5-mini:batch,OpenAI: GPT-5 Mini (batch),openai,batch,false,paid,0.125,1.0,400000,2025-08-07,text+image+file->text,,closed
+2026-11-30,openai/gpt-5-nano,OpenAI: GPT-5 Nano,openai,base,false,paid,0.05,0.4,400000,2025-08-07,text+image+file->text,,closed
+2026-11-30,openai/gpt-5-nano:batch,OpenAI: GPT-5 Nano (batch),openai,batch,false,paid,0.025,0.2,400000,2025-08-07,text+image+file->text,,closed
+2026-11-30,openai/gpt-5-pro,OpenAI: GPT-5 Pro,openai,base,false,paid,15.0,120.0,400000,2025-10-06,text+image+file->text,,closed
+2026-11-30,openai/gpt-5-pro:batch,OpenAI: GPT-5 Pro (batch),openai,batch,false,paid,7.5,60.0,400000,2025-10-06,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.1,OpenAI: GPT-5.1,openai,base,false,paid,1.25,10.0,400000,2025-11-13,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.1-codex,OpenAI: GPT-5.1-Codex,openai,base,false,paid,1.25,10.0,400000,2025-11-13,text+image->text,,closed
+2026-11-30,openai/gpt-5.1-codex-max,OpenAI: GPT-5.1-Codex-Max,openai,base,false,paid,1.25,10.0,400000,2025-12-04,text+image->text,,closed
+2026-11-30,openai/gpt-5.1-codex-mini,OpenAI: GPT-5.1-Codex-Mini,openai,base,false,paid,0.25,2.0,400000,2025-11-13,text+image->text,,closed
+2026-11-30,openai/gpt-5.1:batch,OpenAI: GPT-5.1 (batch),openai,batch,false,paid,0.625,5.0,400000,2025-11-13,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.2,OpenAI: GPT-5.2,openai,base,false,paid,1.75,14.0,400000,2025-12-10,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.2-chat,OpenAI: GPT-5.2 Chat,openai,base,false,paid,1.75,14.0,128000,2025-12-10,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.2-codex,OpenAI: GPT-5.2-Codex,openai,base,false,paid,1.75,14.0,400000,2026-01-14,text+image->text,,closed
+2026-11-30,openai/gpt-5.2-pro,OpenAI: GPT-5.2 Pro,openai,base,false,paid,21.0,168.0,400000,2025-12-10,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.2-pro:batch,OpenAI: GPT-5.2 Pro (batch),openai,batch,false,paid,10.5,84.0,400000,2025-12-10,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.2:batch,OpenAI: GPT-5.2 (batch),openai,batch,false,paid,0.875,7.0,400000,2025-12-10,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.3-codex,OpenAI: GPT-5.3-Codex,openai,base,false,paid,1.75,14.0,400000,2026-02-24,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4,OpenAI: GPT-5.4,openai,base,false,paid,2.5,15.0,1050000,2026-03-05,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4-image-2,OpenAI: GPT-5.4 Image 2,openai,base,false,paid,8.0,15.0,272000,2026-04-21,text+image+file->text+image,,closed
+2026-11-30,openai/gpt-5.4-mini,OpenAI: GPT-5.4 Mini,openai,base,false,paid,0.75,4.5,400000,2026-03-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4-mini:batch,OpenAI: GPT-5.4 Mini (batch),openai,batch,false,paid,0.375,2.25,400000,2026-03-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4-nano,OpenAI: GPT-5.4 Nano,openai,base,false,paid,0.2,1.25,400000,2026-03-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4-nano:batch,OpenAI: GPT-5.4 Nano (batch),openai,batch,false,paid,0.1,0.625,400000,2026-03-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4-pro,OpenAI: GPT-5.4 Pro,openai,base,false,paid,30.0,180.0,1050000,2026-03-05,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4-pro:batch,OpenAI: GPT-5.4 Pro (batch),openai,batch,false,paid,15.0,90.0,1050000,2026-03-05,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.4:batch,OpenAI: GPT-5.4 (batch),openai,batch,false,paid,1.25,7.5,1050000,2026-03-05,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.5,OpenAI: GPT-5.5,openai,base,false,paid,5.0,30.0,1050000,2026-04-24,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.5-pro,OpenAI: GPT-5.5 Pro,openai,base,false,paid,30.0,180.0,1050000,2026-04-24,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.5-pro:batch,OpenAI: GPT-5.5 Pro (batch),openai,batch,false,paid,15.0,90.0,1050000,2026-04-24,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.5:batch,OpenAI: GPT-5.5 (batch),openai,batch,false,paid,2.5,15.0,1050000,2026-04-24,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-luna,OpenAI: GPT-5.6 Luna,openai,base,false,paid,0.2,1.2,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-luna-pro,OpenAI: GPT-5.6 Luna Pro,openai,base,false,paid,0.2,1.2,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-luna-pro:batch,OpenAI: GPT-5.6 Luna Pro (batch),openai,batch,false,paid,0.1,0.6,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-luna:batch,OpenAI: GPT-5.6 Luna (batch),openai,batch,false,paid,0.1,0.6,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,openai,base,false,paid,4.0,20.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-sol-pro,OpenAI: GPT-5.6 Sol Pro,openai,base,false,paid,4.0,20.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-sol-pro:batch,OpenAI: GPT-5.6 Sol Pro (batch),openai,batch,false,paid,2.0,10.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-sol:batch,OpenAI: GPT-5.6 Sol (batch),openai,batch,false,paid,2.0,10.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-terra,OpenAI: GPT-5.6 Terra,openai,base,false,paid,2.0,12.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-terra-pro,OpenAI: GPT-5.6 Terra Pro,openai,base,false,paid,2.0,12.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-terra-pro:batch,OpenAI: GPT-5.6 Terra Pro (batch),openai,batch,false,paid,1.0,6.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5.6-terra:batch,OpenAI: GPT-5.6 Terra (batch),openai,batch,false,paid,1.0,6.0,1050000,2026-07-09,text+image+file->text,,closed
+2026-11-30,openai/gpt-5:batch,OpenAI: GPT-5 (batch),openai,batch,false,paid,0.625,5.0,400000,2025-08-07,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-astra,OpenAI: GPT-6 Astra,openai,base,false,paid,10.0,50.0,1050000,2026-09-04,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-astra-pro,OpenAI: GPT-6 Astra Pro,openai,base,false,paid,10.0,50.0,1050000,2026-09-04,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-astra-pro:batch,OpenAI: GPT-6 Astra Pro (batch),openai,batch,false,paid,5.0,25.0,1050000,2026-09-04,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-astra:batch,OpenAI: GPT-6 Astra (batch),openai,batch,false,paid,5.0,25.0,1050000,2026-09-04,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-luna,OpenAI: GPT-6 Luna,openai,base,false,paid,0.1,0.5,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-luna-pro,OpenAI: GPT-6 Luna Pro,openai,base,false,paid,0.1,0.5,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-luna-pro:batch,OpenAI: GPT-6 Luna Pro (batch),openai,batch,false,paid,0.05,0.25,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-luna:batch,OpenAI: GPT-6 Luna (batch),openai,batch,false,paid,0.05,0.25,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-sol,OpenAI: GPT-6 Sol,openai,base,false,paid,2.0,10.0,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-sol-pro,OpenAI: GPT-6 Sol Pro,openai,base,false,paid,2.0,10.0,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-sol-pro:batch,OpenAI: GPT-6 Sol Pro (batch),openai,batch,false,paid,1.0,5.0,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6-sol:batch,OpenAI: GPT-6 Sol (batch),openai,batch,false,paid,1.0,5.0,1050000,2026-09-22,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-sol,OpenAI: GPT-6.1 Sol,openai,base,false,paid,2.0,10.0,1050000,2026-09-29,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-sol-pro,OpenAI: GPT-6.1 Sol Pro,openai,base,false,paid,2.0,10.0,1050000,2026-09-29,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-sol-pro:batch,OpenAI: GPT-6.1 Sol Pro (batch),openai,batch,false,paid,1.0,5.0,1050000,2026-09-29,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-sol:batch,OpenAI: GPT-6.1 Sol (batch),openai,batch,false,paid,1.0,5.0,1050000,2026-09-29,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-terra,OpenAI: GPT-6.1 Terra,openai,base,false,paid,1.0,5.0,1050000,2026-10-26,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-terra-pro,OpenAI: GPT-6.1 Terra Pro,openai,base,false,paid,1.0,5.0,1050000,2026-10-26,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-terra-pro:batch,OpenAI: GPT-6.1 Terra Pro (batch),openai,batch,false,paid,0.5,2.5,1050000,2026-10-26,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.1-terra:batch,OpenAI: GPT-6.1 Terra (batch),openai,batch,false,paid,0.5,2.5,1050000,2026-10-26,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-astra,OpenAI: GPT-6.2 Astra,openai,base,false,paid,8.0,40.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-astra-pro,OpenAI: GPT-6.2 Astra Pro,openai,base,false,paid,8.0,40.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-astra-pro:batch,OpenAI: GPT-6.2 Astra Pro (batch),openai,batch,false,paid,4.0,20.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-astra:batch,OpenAI: GPT-6.2 Astra (batch),openai,batch,false,paid,4.0,20.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-sol,OpenAI: GPT-6.2 Sol,openai,base,false,paid,2.0,10.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-sol-pro,OpenAI: GPT-6.2 Sol Pro,openai,base,false,paid,2.0,10.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-sol-pro:batch,OpenAI: GPT-6.2 Sol Pro (batch),openai,batch,false,paid,1.0,5.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-6.2-sol:batch,OpenAI: GPT-6.2 Sol (batch),openai,batch,false,paid,1.0,5.0,1050000,2026-11-17,text+image+file->text,,closed
+2026-11-30,openai/gpt-audio,OpenAI: GPT Audio,openai,base,false,paid,2.5,10.0,128000,2026-01-19,text+audio->text+audio,,closed
+2026-11-30,openai/gpt-audio-mini,OpenAI: GPT Audio Mini,openai,base,false,paid,0.6,2.4,128000,2026-01-19,text+audio->text+audio,,closed
+2026-11-30,openai/gpt-chat-latest,OpenAI: GPT Chat Latest,openai,base,false,paid,5.0,30.0,400000,2026-05-05,text+image+file->text,,closed
+2026-11-30,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,openai,base,false,paid,0.05,0.25,131072,2025-08-05,text->text,openai/gpt-oss-120b,open-weight
+2026-11-30,openai/gpt-oss-120b:batch,OpenAI: gpt-oss-120b (batch),openai,batch,false,paid,0.0296,0.136,131072,2025-08-05,text->text,openai/gpt-oss-120b,open-weight
+2026-11-30,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,openai,base,false,paid,0.075,0.3,131072,2025-08-05,text->text,openai/gpt-oss-20b,open-weight
+2026-11-30,openai/gpt-oss-20b:batch,OpenAI: gpt-oss-20b (batch),openai,batch,false,paid,0.024,0.112,131072,2025-08-05,text->text,openai/gpt-oss-20b,open-weight
+2026-11-30,openai/gpt-oss-safeguard-20b,OpenAI: gpt-oss-safeguard-20b,openai,base,false,paid,0.075,0.3,131072,2025-10-29,text->text,openai/gpt-oss-safeguard-20b,open-weight
+2026-11-30,openai/o3,OpenAI: o3,openai,base,false,paid,2.0,8.0,200000,2025-04-16,text+image+file->text,,closed
+2026-11-30,openai/o3-mini:batch,OpenAI: o3 Mini (batch),openai,batch,false,paid,0.55,2.2,200000,2025-01-31,text+file->text,,closed
+2026-11-30,openai/o3-pro,OpenAI: o3 Pro,openai,base,false,paid,20.0,80.0,200000,2025-06-10,text+image+file->text,,closed
+2026-11-30,openai/o3:batch,OpenAI: o3 (batch),openai,batch,false,paid,1.0,4.0,200000,2025-04-16,text+image+file->text,,closed
+2026-11-30,openai/o4-mini:batch,OpenAI: o4 Mini (batch),openai,batch,false,paid,0.55,2.2,200000,2025-04-16,text+image+file->text,,closed
+2026-11-30,openrouter/auto,Auto Router,openrouter,base,false,variable,,,2000000,2026-11-05,text+image+file+audio+video->text+image,,closed
+2026-11-30,openrouter/auto-beta,Auto Router (Beta),openrouter,base,false,variable,,,2000000,2026-07-17,text+image+file+audio+video->text+image,,closed
+2026-11-30,openrouter/auto-code,Auto Code,openrouter,base,false,variable,,,2000000,2026-11-05,text+image+file+audio+video->text+image,,closed
+2026-11-30,openrouter/bodybuilder,Body Builder (beta),openrouter,base,false,variable,,,128000,2025-12-05,text->text,,closed
+2026-11-30,openrouter/free,Free Models Router,openrouter,base,false,free,0.0,0.0,200000,2026-02-01,text+image->text,,closed
+2026-11-30,openrouter/fusion,OpenRouter: Fusion,openrouter,base,false,variable,,,1000000,2026-06-13,text->text,,closed
+2026-11-30,openrouter/pareto-code,Pareto Code Router,openrouter,base,false,variable,,,2000000,2026-04-21,text->text,,closed
+2026-11-30,particle-ai/particle-1,Particle AI: Particle-1,particle-ai,base,false,paid,0.07,0.5,1048576,2026-10-28,text+image->text,,closed
+2026-11-30,particle-ai/particle-1:free,Particle AI: Particle-1 (free),particle-ai,free,false,free,0.0,0.0,1048576,2026-10-28,text+image->text,,closed
+2026-11-30,perceptron/perceptron-mk1,Perceptron: Perceptron Mk1,perceptron,base,false,paid,0.15,1.5,32768,2026-05-12,text+image+video->text,,closed
+2026-11-30,perceptron/perceptron-mk1.5,Perceptron: Perceptron Mk1.5,perceptron,base,false,paid,0.15,1.5,36864,2026-09-25,text+image+audio+video->text,,closed
+2026-11-30,perplexity/sonar,Perplexity: Sonar,perplexity,base,false,paid,1.0,1.0,127072,2025-01-27,text+image->text,,closed
+2026-11-30,perplexity/sonar-deep-research,Perplexity: Sonar Deep Research,perplexity,base,false,paid,2.0,8.0,128000,2025-03-07,text->text,,closed
+2026-11-30,perplexity/sonar-pro,Perplexity: Sonar Pro,perplexity,base,false,paid,3.0,15.0,200000,2025-03-07,text+image->text,,closed
+2026-11-30,perplexity/sonar-pro-search,Perplexity: Sonar Pro Search,perplexity,base,false,paid,3.0,15.0,200000,2025-10-30,text+image->text,,closed
+2026-11-30,perplexity/sonar-reasoning-pro,Perplexity: Sonar Reasoning Pro,perplexity,base,false,paid,2.0,8.0,128000,2025-03-07,text+image->text,,closed
+2026-11-30,prism-ml/ternary-bonsai-2-27b,PrismML: Ternary Bonsai 2 27B,prism-ml,base,false,paid,0.075,0.5,262144,2026-09-18,text+image->text,prism-ml/Ternary-Bonsai-2-27B-gguf,open-weight
+2026-11-30,prism-ml/ternary-bonsai-2-9b,PrismML: Ternary Bonsai 2 9B,prism-ml,base,false,paid,0.08,0.13,262144,2026-10-16,text+image->text,prism-ml/Ternary-Bonsai-2-9B-gguf,open-weight
+2026-11-30,qwen/qwen-2.5-72b-instruct,Qwen2.5 72B Instruct,qwen,base,false,paid,0.36,0.4,32768,2024-09-19,text->text,Qwen/Qwen2.5-72B-Instruct,open-weight
+2026-11-30,qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,qwen,base,false,paid,0.66,1.0,32768,2024-11-11,text->text,Qwen/Qwen2.5-Coder-32B-Instruct,open-weight
+2026-11-30,qwen/qwen-plus,Qwen: Qwen-Plus,qwen,base,false,paid,0.26,0.78,1000000,2025-02-01,text->text,,closed
+2026-11-30,qwen/qwen2.5-vl-72b-instruct,Qwen: Qwen2.5 VL 72B Instruct,qwen,base,false,paid,0.8,1.0,128000,2025-02-01,text+image->text,Qwen/Qwen2.5-VL-72B-Instruct,open-weight
+2026-11-30,qwen/qwen3-14b,Qwen: Qwen3 14B,qwen,base,false,paid,0.12,0.24,40960,2025-04-28,text->text,Qwen/Qwen3-14B,open-weight
+2026-11-30,qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,qwen,base,false,paid,0.14,0.8,262144,2025-07-21,text->text,Qwen/Qwen3-235B-A22B-Instruct-2507,open-weight
+2026-11-30,qwen/qwen3-30b-a3b,Qwen: Qwen3 30B A3B,qwen,base,false,paid,0.12,0.5,40960,2025-04-28,text->text,Qwen/Qwen3-30B-A3B,open-weight
+2026-11-30,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,qwen,base,false,paid,0.1,0.3,262144,2025-07-29,text->text,Qwen/Qwen3-30B-A3B-Instruct-2507,open-weight
+2026-11-30,qwen/qwen3-32b,Qwen: Qwen3 32B,qwen,base,false,paid,0.08,0.28,131072,2025-04-28,text->text,Qwen/Qwen3-32B,open-weight
+2026-11-30,qwen/qwen3-coder,Qwen: Qwen3 Coder 480B A35B,qwen,base,false,paid,0.3,1.0,262144,2025-07-23,text->text,Qwen/Qwen3-Coder-480B-A35B-Instruct,open-weight
+2026-11-30,qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,qwen,base,false,paid,0.07,0.28,262144,2025-07-31,text->text,Qwen/Qwen3-Coder-30B-A3B-Instruct,open-weight
+2026-11-30,qwen/qwen3-coder-flash,Qwen: Qwen3 Coder Flash,qwen,base,false,paid,0.195,0.975,1000000,2025-09-17,text->text,,closed
+2026-11-30,qwen/qwen3-coder-next,Qwen: Qwen3 Coder Next,qwen,base,false,paid,0.12,0.8,262144,2026-02-04,text->text,Qwen/Qwen3-Coder-Next,open-weight
+2026-11-30,qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,qwen,base,false,paid,0.1,1.1,262144,2025-09-11,text->text,Qwen/Qwen3-Next-80B-A3B-Instruct,open-weight
+2026-11-30,qwen/qwen3-vl-235b-a22b-instruct,Qwen: Qwen3 VL 235B A22B Instruct,qwen,base,false,paid,0.21,1.9,262144,2025-09-23,text+image->text,Qwen/Qwen3-VL-235B-A22B-Instruct,open-weight
+2026-11-30,qwen/qwen3-vl-30b-a3b-instruct,Qwen: Qwen3 VL 30B A3B Instruct,qwen,base,false,paid,0.15,0.6,262144,2025-10-06,text+image->text,Qwen/Qwen3-VL-30B-A3B-Instruct,open-weight
+2026-11-30,qwen/qwen3-vl-8b-instruct,Qwen: Qwen3 VL 8B Instruct,qwen,base,false,paid,0.25,0.75,262144,2025-10-14,text+image->text,Qwen/Qwen3-VL-8B-Instruct,open-weight
+2026-11-30,qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,qwen,base,false,paid,0.26,2.08,262144,2026-02-25,text+image+video->text,Qwen/Qwen3.5-122B-A10B,open-weight
+2026-11-30,qwen/qwen3.5-27b,Qwen: Qwen3.5-27B,qwen,base,false,paid,0.26,2.6,262144,2026-02-25,text+image+video->text,Qwen/Qwen3.5-27B,open-weight
+2026-11-30,qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,qwen,base,false,paid,0.14,1.0,262144,2026-02-25,text+image+video->text,Qwen/Qwen3.5-35B-A3B,open-weight
+2026-11-30,qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,qwen,base,false,paid,0.5,3.6,262144,2026-02-16,text+image+video->text,Qwen/Qwen3.5-397B-A17B,open-weight
+2026-11-30,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,base,false,paid,0.085,0.125,262144,2026-03-10,text+image+video->text,Qwen/Qwen3.5-9B,open-weight
+2026-11-30,qwen/qwen3.5-flash-02-23,Qwen: Qwen3.5-Flash,qwen,base,false,paid,0.065,0.26,1000000,2026-02-25,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,qwen,base,false,paid,0.26,1.56,1000000,2026-02-16,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.5-plus-20260420,Qwen: Qwen3.5 Plus 2026-04-20,qwen,base,false,paid,0.3,1.8,1000000,2026-04-27,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,qwen,base,false,paid,0.32,3.2,262144,2026-04-27,text+image+video->text,Qwen/Qwen3.6-27B,open-weight
+2026-11-30,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen,base,false,paid,0.1,0.89,262144,2026-04-27,text+image+video->text,Qwen/Qwen3.6-35B-A3B,open-weight
+2026-11-30,qwen/qwen3.6-flash,Qwen: Qwen3.6 Flash,qwen,base,false,paid,0.1875,1.125,1000000,2026-04-27,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.6-plus,Qwen: Qwen3.6 Plus,qwen,base,false,paid,0.325,1.95,1000000,2026-04-02,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,base,false,paid,0.03,0.13,1000000,2026-07-27,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.7-max,Qwen: Qwen3.7 Max,qwen,base,false,paid,1.475,4.425,1000000,2026-05-21,text->text,,closed
+2026-11-30,qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,qwen,base,false,paid,0.32,1.28,1000000,2026-06-03,text+image->text,,closed
+2026-11-30,qwen/qwen3.7-plus:batch,Qwen: Qwen3.7 Plus (batch),qwen,batch,false,paid,0.23,0.92,262144,2026-06-03,text+image->text,,closed
+2026-11-30,qwen/qwen3.8-2.4t-a95b,Qwen: Qwen3.8 2.4T A95B,qwen,base,false,paid,2.0,6.0,1000000,2026-08-12,text->text,Qwen/Qwen3.8-2.4T-A95B,open-weight
+2026-11-30,qwen/qwen3.8-27b,Qwen: Qwen3.8 27B,qwen,base,false,paid,0.06,1.96,1024000,2026-08-14,text+image+video->text,Qwen/Qwen3.8-27B,open-weight
+2026-11-30,qwen/qwen3.8-27b:batch,Qwen: Qwen3.8 27B (batch),qwen,batch,false,paid,0.16,2.0,262144,2026-08-14,text+image+video->text,Qwen/Qwen3.8-27B,open-weight
+2026-11-30,qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,qwen,base,false,paid,0.15,0.47,1000000,2026-08-26,text+image+video->text,Qwen/Qwen3.8-Flash-Next,open-weight
+2026-11-30,qwen/qwen3.8-max-0902,Qwen: Qwen3.8 Max (0902),qwen,base,false,paid,2.0,6.0,1000000,2026-09-03,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.8-max-0902:batch,Qwen: Qwen3.8 Max (0902) (batch),qwen,batch,false,paid,1.15,3.45,262144,2026-09-03,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.8-max-prime,Qwen: Qwen3.8 Max Prime,qwen,base,false,paid,4.0,12.0,1000000,2026-09-23,text+image+video->text,,closed
+2026-11-30,qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,qwen,base,false,paid,0.15,0.47,1000000,2026-09-21,text+image+audio+video->text,,closed
+2026-11-30,qwen/qwen4-max,Qwen: Qwen4 Max,qwen,base,false,paid,1.425,4.275,1000000,2026-11-16,text+image+video->text,,closed
+2026-11-30,radixark/daisyrose-27b,RadixArk: DaisyRose 27B,radixark,base,false,paid,0.15,1.875,262144,2026-11-21,text+image->text,RadixArk/DaisyRose-27B,open-weight
+2026-11-30,recursive/flint-v1.0:free,Recursive: Flint (free),recursive,free,false,free,0.0,0.0,262144,2026-10-21,text->text,RecursiveSI/flint,open-weight
+2026-11-30,reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,reflection,base,false,paid,0.3,1.0,1048576,2026-10-16,text->text,reflection/Beam-1.0-501B-A23B,open-weight
+2026-11-30,rekaai/reka-edge,Reka Edge,rekaai,base,false,paid,0.1,0.1,16384,2026-03-20,text+image+video->text,RekaAI/reka-edge-2603,open-weight
+2026-11-30,rekaai/reka-flash-3,Reka Flash 3,rekaai,base,false,paid,0.1,0.2,65536,2025-03-12,text->text,RekaAI/reka-flash-3,open-weight
+2026-11-30,relace/relace-apply-3,Relace: Relace Apply 3,relace,base,false,paid,0.85,1.25,256000,2025-09-26,text->text,,closed
+2026-11-30,relace/relace-search,Relace: Relace Search,relace,base,false,paid,1.0,3.0,256000,2025-12-08,text->text,,closed
+2026-11-30,ricursiveai/ripple-65b-preview,Ricursive: Ripple 65B Preview,ricursiveai,base,false,paid,0.1,0.3,1048576,2026-11-04,text->text,ricursiveAI/Ripple-65B-Preview,open-weight
+2026-11-30,sakana/fugu-max,Sakana: Fugu Max,sakana,base,false,paid,2.0,6.0,1000000,2026-09-11,text+image+file->text,,closed
+2026-11-30,sakana/fugu-ultra,Sakana: Fugu Ultra,sakana,base,false,paid,5.0,30.0,1000000,2026-06-24,text+image->text,,closed
+2026-11-30,sakana/fugu-ultra-v2,Sakana: Fugu Ultra v2,sakana,base,false,paid,5.0,30.0,1000000,2026-09-11,text+image+file->text,,closed
+2026-11-30,sakana/sakana-namazu,Sakana: Sakana Namazu,sakana,base,false,paid,0.95,4.0,262144,2026-08-11,text+image+file->text,,closed
+2026-11-30,sao10k/l3-lunaris-8b,Sao10K: Llama 3 8B Lunaris,sao10k,base,false,paid,0.04,0.05,8192,2024-08-13,text->text,Sao10K/L3-8B-Lunaris-v1,open-weight
+2026-11-30,sao10k/l3.1-euryale-70b,Sao10K: Llama 3.1 Euryale 70B v2.2,sao10k,base,false,paid,0.85,0.85,131072,2024-08-28,text->text,Sao10K/L3.1-70B-Euryale-v2.2,open-weight
+2026-11-30,scaledown/extract,ScaleDown: Extract,scaledown,base,false,paid,0.04,0.0,1000000,2026-10-13,text+image+file->text,,closed
+2026-11-30,scaledown/summarize,ScaleDown: Summarize,scaledown,base,false,paid,0.04,0.0,1000000,2026-10-13,text+image+file->text,,closed
+2026-11-30,stepfun/step-3.7-flash,StepFun: Step 3.7 Flash,stepfun,base,false,paid,0.2,1.15,256000,2026-05-28,text+image+video->text,stepfun-ai/Step-3.7-Flash,open-weight
+2026-11-30,stepfun/step-5,StepFun: Step 5,stepfun,base,false,paid,1.0,2.7,1000000,2026-11-30,text+image+video->text,,closed
+2026-11-30,stepfun/step-5-preview,StepFun: Step 5 Preview,stepfun,base,false,paid,1.0,2.7,262144,2026-10-08,text+image+video->text,stepfun-ai/Step-5-Preview,open-weight
+2026-11-30,tencent/hy-mt2-1.8b,Tencent: Hy-MT2-1.8B,tencent,base,false,paid,0.044,0.177,8192,2026-08-20,text->text,tencent/Hy-MT2-1.8B,open-weight
+2026-11-30,tencent/hy-mt2-30b-a3b,Tencent: Hy-MT2-30B-A3B,tencent,base,false,paid,0.074,0.295,8192,2026-08-20,text->text,tencent/Hy-MT2-30B-A3B,open-weight
+2026-11-30,tencent/hy-mt2-7b,Tencent: Hy-MT2-7B,tencent,base,false,paid,0.074,0.295,8192,2026-08-19,text->text,tencent/Hy-MT2-7B,open-weight
+2026-11-30,tencent/hy3,Tencent: Hy3,tencent,base,false,paid,0.0825,0.33,262144,2026-07-06,text->text,tencent/Hy3,open-weight
+2026-11-30,tencent/hy4,Tencent: Hy4,tencent,base,false,paid,0.417,1.2505,1048576,2026-11-04,text+image->text,tencent/Hy4,open-weight
+2026-11-30,tencent/hy4-flash,Tencent: Hy4 flash,tencent,base,false,paid,0.07,0.281,1048576,2026-11-16,text+image->text,tencent/Hy4-flash,open-weight
+2026-11-30,tencent/hy4-preview,Tencent: Hy4 preview,tencent,base,false,paid,0.7506,2.2509,1048576,2026-08-28,text->text,tencent/Hy4-preview,open-weight
+2026-11-30,thedrummer/cydonia-24b-v4.1,TheDrummer: Cydonia 24B V4.1,thedrummer,base,false,paid,0.3,0.5,131072,2025-09-27,text->text,thedrummer/cydonia-24b-v4.1,open-weight
+2026-11-30,thedrummer/skyfall-36b-v2,TheDrummer: Skyfall 36B V2,thedrummer,base,false,paid,0.55,0.8,32768,2025-03-10,text->text,TheDrummer/Skyfall-36B-v2,open-weight
+2026-11-30,thedrummer/unslopnemo-12b,TheDrummer: UnslopNemo 12B,thedrummer,base,false,paid,0.4,0.4,1024000,2024-11-08,text->text,TheDrummer/UnslopNemo-12B-v4.1,open-weight
+2026-11-30,thinkingmachines/inkling,Thinking Machines: Inkling,thinkingmachines,base,false,paid,1.0,4.05,1048576,2026-07-17,text+image+audio->text,thinkingmachines/Inkling,open-weight
+2026-11-30,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,thinkingmachines,base,false,paid,0.06,0.24,1048576,2026-11-21,text+image->text,thinkingmachines/Inkling-2-Mini,open-weight
+2026-11-30,thinkingmachines/inkling-2-small,Thinking Machines: Inkling 2 Small,thinkingmachines,base,false,paid,0.15,0.5,1048576,2026-11-09,text+image->text,thinkingmachines/Inkling-2-Small,open-weight
+2026-11-30,thinkingmachines/inkling-small,Thinking Machines: Inkling Small,thinkingmachines,base,false,paid,0.45,1.2,524288,2026-07-30,text+image+audio->text,thinkingmachines/Inkling-Small,open-weight
+2026-11-30,thinkingmachines/inkling-small:batch,Thinking Machines: Inkling Small (batch),thinkingmachines,batch,false,paid,0.36,0.96,524288,2026-07-30,text+image+audio->text,thinkingmachines/Inkling-Small,open-weight
+2026-11-30,tngtech/deepseek-r1t2-chimera,TNG: DeepSeek R1T2 Chimera,tngtech,base,false,paid,1.0,2.625,131072,2025-07-08,text->text,tngtech/DeepSeek-TNG-R1T2-Chimera,open-weight
+2026-11-30,typesafe/jev-router,TypeSafe: Jev Router,typesafe,base,false,variable,,,1000000,2026-09-25,text+image+file+audio+video->text,,closed
+2026-11-30,undi95/remm-slerp-l2-13b,ReMM SLERP 13B,undi95,base,false,paid,0.3,0.5,6144,2023-07-22,text->text,Undi95/ReMM-SLERP-L2-13B,open-weight
+2026-11-30,upstage/solar-mini-4-5,Upstage: Solar Mini 4.5 (Preview),upstage,base,false,paid,0.01,0.04,524288,2026-11-24,text->text,,closed
+2026-11-30,upstage/solar-mini4,Upstage: Solar Mini 4,upstage,base,false,paid,0.05,0.2,524288,2026-09-23,text->text,,closed
+2026-11-30,upstage/solar-pro-4-contributor,Upstage: Solar Pro 4 Contributor,upstage,base,false,paid,0.09,0.36,524288,2026-11-24,text->text,,closed
+2026-11-30,upstage/solar-pro4,Upstage: Solar Pro 4,upstage,base,false,paid,0.15,0.6,524288,2026-08-10,text->text,,closed
+2026-11-30,writer/palmyra-x5,Writer: Palmyra X5,writer,base,false,paid,0.6,6.0,1040000,2026-01-21,text->text,,closed
+2026-11-30,x-ai/grok-4.20,SpaceXSI: Grok 4.20,x-ai,base,false,paid,1.25,2.5,2000000,2026-03-31,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.20-multi-agent,SpaceXSI: Grok 4.20 Multi-Agent,x-ai,base,false,paid,1.25,2.5,2000000,2026-03-31,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.3,SpaceXSI: Grok 4.3,x-ai,base,false,paid,1.25,2.5,1000000,2026-04-30,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.3:batch,SpaceXSI: Grok 4.3 (batch),x-ai,batch,false,paid,1.0,2.0,1000000,2026-04-30,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.5,SpaceXSI: Grok 4.5,x-ai,base,false,paid,2.0,6.0,500000,2026-07-08,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.6,SpaceXSI: Grok 4.6,x-ai,base,false,paid,2.0,6.0,500000,2026-08-12,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.6:batch,SpaceXSI: Grok 4.6 (batch),x-ai,batch,false,paid,1.6,4.8,500000,2026-08-12,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.7,SpaceXSI: Grok 4.7,x-ai,base,false,paid,2.0,6.0,500000,2026-09-21,text+image+file->text,,closed
+2026-11-30,x-ai/grok-4.7:batch,SpaceXSI: Grok 4.7 (batch),x-ai,batch,false,paid,1.6,4.8,500000,2026-09-21,text+image+file->text,,closed
+2026-11-30,xiaomi/mimo-v2.6-flash,Xiaomi: MiMo-V2.6-Flash,xiaomi,base,false,paid,0.14,0.28,1048576,2026-09-21,text+image+audio+video->text,XiaomiMiMo/MiMo-V2.6-Flash-RL,open-weight
+2026-11-30,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,xiaomi,base,false,paid,0.5,1.0,1048576,2026-11-23,text+image+audio+video->text,XiaomiMiMo/MiMo-V2.6-Flash-MOPD,open-weight
+2026-11-30,xiaomi/mimo-v2.6-pro,Xiaomi: MiMo-V2.6-Pro,xiaomi,base,false,paid,0.435,0.87,1048576,2026-09-21,text+image+audio+video->text,XiaomiMiMo/MiMo-V2.6-Pro-RL,open-weight
+2026-11-30,xiaomi/mimo-v2.6-pro-ultraspeed,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,xiaomi,base,false,paid,4.35,8.7,1048576,2026-09-21,text+image+audio+video->text,,closed
+2026-11-30,z-ai/glm-4.5,Z.ai: GLM 4.5,z-ai,base,false,paid,0.6,2.2,131072,2025-07-25,text->text,zai-org/GLM-4.5,open-weight
+2026-11-30,z-ai/glm-4.5-air,Z.ai: GLM 4.5 Air,z-ai,base,false,paid,0.2,1.1,131072,2025-07-25,text->text,zai-org/GLM-4.5-Air,open-weight
+2026-11-30,z-ai/glm-4.5v,Z.ai: GLM 4.5V,z-ai,base,false,paid,0.6,1.8,65536,2025-08-11,text+image->text,zai-org/GLM-4.5V,open-weight
+2026-11-30,z-ai/glm-4.6,Z.ai: GLM 4.6,z-ai,base,false,paid,0.5,2.0,202752,2025-09-30,text->text,zai-org/GLM-4.6,open-weight
+2026-11-30,z-ai/glm-4.6v,Z.ai: GLM 4.6V,z-ai,base,false,paid,0.3,0.9,131072,2025-12-08,text+image+video->text,zai-org/GLM-4.6V,open-weight
+2026-11-30,z-ai/glm-4.7,Z.ai: GLM 4.7,z-ai,base,false,paid,0.4,1.75,204800,2025-12-22,text->text,zai-org/GLM-4.7,open-weight
+2026-11-30,z-ai/glm-4.7-flash,Z.ai: GLM 4.7 Flash,z-ai,base,false,paid,0.0605,0.4,131072,2026-01-19,text->text,zai-org/GLM-4.7-Flash,open-weight
+2026-11-30,z-ai/glm-5,Z.ai: GLM 5,z-ai,base,false,paid,1.0,3.2,204800,2026-02-11,text->text,zai-org/GLM-5,open-weight
+2026-11-30,z-ai/glm-5-turbo,Z.ai: GLM 5 Turbo,z-ai,base,false,paid,1.2,4.0,202752,2026-03-15,text->text,,closed
+2026-11-30,z-ai/glm-5.1,Z.ai: GLM 5.1,z-ai,base,false,paid,1.4,4.4,204800,2026-04-07,text->text,zai-org/GLM-5.1,open-weight
+2026-11-30,z-ai/glm-5.2,Z.ai: GLM 5.2,z-ai,base,false,paid,0.007,6.8,1048576,2026-06-16,text->text,zai-org/GLM-5.2,open-weight
+2026-11-30,z-ai/glm-5.3,Z.ai: GLM 5.3,z-ai,base,false,paid,0.0699,1.4,1048576,2026-08-18,text->text,zai-org/GLM-5.3,open-weight
+2026-11-30,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,z-ai,base,false,paid,0.0356,0.0815,1048576,2026-08-26,text+image+video->text,zai-org/GLM-5.3-Flash,open-weight
+2026-11-30,z-ai/glm-5.3-flash:batch,Z.ai: GLM 5.3 Flash (batch),z-ai,batch,false,paid,0.023,0.068,1048576,2026-08-26,text+image+video->text,zai-org/GLM-5.3-Flash,open-weight
+2026-11-30,z-ai/glm-5.3-flashx,Z.ai: GLM 5.3 FlashX,z-ai,base,false,paid,0.37,1.25,1048576,2026-09-18,text+image+video->text,,closed
+2026-11-30,z-ai/glm-5.3-flashx-legal,Z.ai: GLM 5.3 FlashX Legal,z-ai,base,false,paid,0.37,1.25,1048576,2026-11-02,text+image+video->text,,closed
+2026-11-30,z-ai/glm-5.3-prime,Z.ai: GLM 5.3 Prime,z-ai,base,false,paid,1.68,5.28,1000000,2026-09-23,text->text,,closed
+2026-11-30,z-ai/glm-5.3:batch,Z.ai: GLM 5.3 (batch),z-ai,batch,false,paid,0.28,1.249,1048576,2026-08-18,text->text,zai-org/GLM-5.3,open-weight
+2026-11-30,z-ai/glm-5v-turbo,Z.ai: GLM 5V Turbo,z-ai,base,false,paid,1.2,4.0,202752,2026-04-01,text+image+video->text,,closed
+2026-11-30,~anthropic/claude-fable-latest,Anthropic: Claude Fable Latest,anthropic,base,true,paid,8.0,40.0,1000000,2026-06-09,text+image+file->text,,closed
+2026-11-30,~anthropic/claude-haiku-latest,Anthropic: Claude Haiku Latest,anthropic,base,true,paid,0.1,0.5,1000000,2026-04-27,text+image+file->text,,closed
+2026-11-30,~anthropic/claude-opus-latest,Anthropic: Claude Opus Latest,anthropic,base,true,paid,4.0,20.0,1000000,2026-04-21,text+image+file->text,,closed
+2026-11-30,~anthropic/claude-sonnet-latest,Anthropic: Claude Sonnet Latest,anthropic,base,true,paid,2.0,10.0,1000000,2026-04-27,text+image+file->text,,closed
+2026-11-30,~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,deepseek,base,true,paid,0.036,0.5,1048576,2026-09-14,text+image->text,,closed
+2026-11-30,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,deepseek,base,true,paid,0.0999,5.0,1048576,2026-09-14,text->text,,closed
+2026-11-30,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,deepseek,base,true,paid,0.04532,0.13596,1048576,2026-08-01,text->text,,closed
+2026-11-30,~google/gemini-flash-latest,Google: Gemini Flash Latest,google,base,true,paid,1.5,7.5,1048576,2026-04-27,text+image+file+audio+video->text,,closed
+2026-11-30,~google/gemini-pro-latest,Google: Gemini Pro Latest,google,base,true,paid,2.0,10.0,1048576,2026-04-27,text+image+file+audio+video->text,,closed
+2026-11-30,~moonshotai/kimi-latest,MoonshotAI: Kimi Latest,moonshotai,base,true,paid,0.1453,12.2894,1048576,2026-04-27,text+image+video->text,,closed
+2026-11-30,~moonshotai/kimi-pro-latest,MoonshotAI: Kimi Pro Latest,moonshotai,base,true,paid,0.2403,8.1523,1048576,2026-11-30,text+image+video->text,,closed
+2026-11-30,~openai/gpt-astra-latest,OpenAI: GPT Astra Latest,openai,base,true,paid,8.0,40.0,1050000,2026-09-11,text+image+file->text,,closed
+2026-11-30,~openai/gpt-luna-latest,OpenAI: GPT Luna Latest,openai,base,true,paid,0.1,0.5,1050000,2026-09-11,text+image+file->text,,closed
+2026-11-30,~openai/gpt-mini-latest,OpenAI: GPT Mini Latest,openai,base,true,paid,0.75,4.5,400000,2026-04-27,text+image+file->text,,closed
+2026-11-30,~openai/gpt-sol-latest,OpenAI: GPT Sol Latest,openai,base,true,paid,2.0,10.0,1050000,2026-09-11,text+image+file->text,,closed
+2026-11-30,~openai/gpt-terra-latest,OpenAI: GPT Terra Latest,openai,base,true,paid,1.0,5.0,1050000,2026-09-11,text+image+file->text,,closed
+2026-11-30,~unbiased/pareto-latest,Pareto Latest,unbiased,base,true,variable,,,262144,2026-10-13,text+image->text,,closed
+2026-11-30,~x-ai/grok-latest,xAI: Grok Latest,x-ai,base,true,paid,2.0,6.0,500000,2026-07-08,text+image+file->text,,closed
+2026-11-30,~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,z-ai,base,true,paid,0.0356,0.0815,1048576,2026-08-27,text+image+video->text,,closed
+2026-11-30,~z-ai/glm-latest,Z.ai: GLM Latest,z-ai,base,true,paid,0.0698,1.32,1048576,2026-08-19,text->text,,closed
