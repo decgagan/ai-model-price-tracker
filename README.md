@@ -108,3 +108,7 @@ These are hand-picked, so a different list would give different numbers, and pri
 - **Prices are list prices for text tokens.** Caching, images, audio, web search and extra charges for very long prompts aren't captured.
 - **The set of models changes.** Median prices over time mix real price cuts with new launches and retirements.
 - **The history starts on 19 November 2026.** Earlier prices aren't available.
+
+## Licence
+
+Released under the [MIT Licence](LICENSE).
